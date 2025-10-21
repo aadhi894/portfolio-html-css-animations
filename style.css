@@ -1,0 +1,256 @@
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "Open Sans", sans-serif;
+}
+nav{
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    gap: 45px;
+    margin-right: 25px;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: larger ;
+}
+nav a:hover{
+    color: red;
+    text-decoration: underline;
+}
+#Home{
+    margin-left: 100px;
+    margin-top: 200px;
+    position: relative;
+}
+.Home-contents{
+    width: 35%;
+}
+.Home-contents h1{
+    font-family: "Dancing Script", cursive;
+    font-size: 72px;
+    margin-bottom: bold;
+}
+.Home-contents p{
+    font-weight: bold;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+.Home-contents a{
+    background-color: black;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+.Home-images{
+    width: 60%;
+    position:absolute;
+    right: 0;
+    height: 75vh;
+    top: -200px;
+}
+.groupimg{
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transition: left 2s , top 2s
+
+}
+.Home-images:hover #shapeimg{
+    top: -100px;
+}
+.Home-images:hover #girlimg{
+    left: -50px;
+}
+#About{
+    margin-top: 450px;
+    margin-left: 100px;
+}
+.main-head{
+    text-align: center;
+}
+.sub-head{
+    text-align: center;
+    color: green;
+}
+.About-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 80px;
+    align-items: center;
+}
+.About-image img{
+    width: 75%;
+
+}
+.About-contents p{
+    font-weight: bolder;
+    line-height: 1.5;
+    text-align: left;
+    font-size: large;
+}
+.About-contents ul{
+    list-style: none;
+    margin-top: 10px;
+}
+.About-contents li{
+    font-weight: bold;
+    margin-top: 7px;
+}
+.Skills-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
+    align-items: center;
+}
+.Skills-image img{
+    width: 75%;
+}
+#Skills{
+    margin-left: 100px;
+}
+.html-chart{
+    display: flex;
+    justify-content: space-between;
+position: relative;
+}
+.base-bar{
+    background-color: black;
+    width: 100%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.html-bar{
+    background-color: orange;
+    width: 89%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.css-chart{
+    display: flex;
+    justify-content: space-between;
+     position: relative;
+}
+.fe-bar{
+    background-color: black;
+    width: 100%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.css-bar{
+    background-color: orange;
+    width: 50%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.js-chart{
+    display: flex;
+    justify-content: space-between;
+position: relative;
+}
+.fr-bar{
+    background-color: black;
+    width: 100%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.js-bar{
+    background-color: orange;
+    width: 72%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.react-chart{
+    display: flex;
+    justify-content: space-between;
+position: relative;
+}
+.react-bar{
+    background-color: black;
+    width: 100%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.re-bar{
+    background-color: orange;
+    width: 76%;
+    height: 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.parent-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+.icon-container a{
+font-size: 40px;
+color: black;
+}
+.icon-container:hover{
+    background-image: linear-gradient(to top,violet,blue);
+    animation-name: myAnimation;
+    animation-duration: 4s;
+}
+.icon-container{
+    padding: 15px;
+    border-radius: 50%;
+}
+.icon-container:hover a{
+    color: white;
+}
+@keyframes myAnimation {
+    0%{
+        transform: rotate(30deg);
+    }
+    25%{
+        transform: rotate(-30deg);
+    }
+    50%{
+        transform: rotate(30deg);
+    }
+    75%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(30deg);
+    }
+    
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar-thumb{
+    background-color: orange;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: white;
+}
+::-webkit-scrollbar{
+    width: 10px;
+}
